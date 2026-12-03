@@ -30,7 +30,7 @@ function draw() {//draw significa dibuixar
   let h = map(vol, 0, 1, 0, 200);
   print(h);
   strokeWeight(2);
-  fill(198+canvipetit,250-canvigran,25-mouseY);//fill és omplir de color el que hi ha a continuació en aquest cas el·lipses. El primer número és el nivell de vermellor(R:red, el segon número és el nivell de verdor(G:green) i el tercer número és el nivell de blavor(B:blue). Podem fer 255x255x255:16.700.000 de colors diferents. He de posar el color que vulgui als ull i a la caraaa canviant els 3 números, buscant a google colors RGB
+  fill(198+mouseX,210-mouseY,25+mouseY);//fill és omplir de color el que hi ha a continuació en aquest cas el·lipses. El primer número és el nivell de vermellor(R:red, el segon número és el nivell de verdor(G:green) i el tercer número és el nivell de blavor(B:blue). Podem fer 255x255x255:16.700.000 de colors diferents. He de posar el color que vulgui als ull i a la caraaa canviant els 3 números, buscant a google colors RGB
 ellipse(mouseX+canvisuau,mouseY+canvisuau+tremolor,mouseX+canvisuau,mouseY+canvisuau+tremolor);//És la cara sencera. El primer número significa la posició X (horizontal) del centre de la el·lipse. El segon número significa la posició Y (vertical) del centre de la el·ipse. El tercer número significa l'amplada de la el·lipse pixels i el quart l'alçada de la el·lipse. Sempre els números són pixels contats des de la cantonada superior equerra, és a dir el punt 0,0 es troba diferent que a matemàtiques (cantonada inferior esquerra)
   fill(23-mouseY/6,115+mouseX,220-mouseY/7);//color dels ulls
   ellipse(mouseX+50,mouseY-50,100+canvimitja,47+canvisuau);//és l'ull dret perquè és 350 de X al centre
