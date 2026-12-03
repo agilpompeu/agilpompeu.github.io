@@ -12,7 +12,7 @@ function draw() {//draw significa dibuixar
    let canviGran=random(0,255);
   let canvisuau=noise(0.001*frameCount)*25;
    let canvisuau2=noise(0.001*frameCount+10000)*127;
-  let tremolor=random(50)
+  let tremolor=random(20)
   background(canviGran);//fons de color gris, és de color gris perqué hi ha un número entre 0 i 255 i el 0 és negre i el 255 és blanc
   print(canvisuau);
   print(canviGran)
